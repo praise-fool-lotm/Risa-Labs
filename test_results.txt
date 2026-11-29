@@ -1,0 +1,19 @@
+PASS Historical totals
+PASS Historical campaign CPA
+PASS As-of no leakage
+PASS Target revision
+PASS Budget arithmetic
+PASS Unknown evidence
+PASS Comparison
+PASS Follow-up
+PASS No fake future date
+PASS Plan base targets
+PASS Scenario cap
+PASS edit recalc
+PASS Persistence
+PASS confirm task
+PASS task persistence
+PASS Invalid input rejected
+PASS Budget cap prevents scale
+PASS Closed event forecast
+Page errors []
